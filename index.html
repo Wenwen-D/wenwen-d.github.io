@@ -1,306 +1,208 @@
-<!DOCTYPE HTML>
-
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wenxuan Ding</title>
-<meta content="Wenxuan Ding" name="author"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<link href="images/wenwen.jpg" rel="shortcut icon" type="image/jpg"/>
-<link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<meta name="author" content="Wenxuan Ding">
+<meta name="description" content="Wenxuan Ding is a Ph.D. student at NYU Courant working on LLM agents and evaluation with Greg Durrett.">
+<meta property="og:title" content="Wenxuan Ding">
+<meta property="og:description" content="Ph.D. student at NYU Courant working on LLM agents and evaluation.">
+<meta property="og:image" content="images/profile.jpg">
+<link rel="icon" href="images/wenwen.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<!-- Fixed Top Navigation Bar -->
-<div class="topbar">
-<div class="nav-container">
-<div class="nav-links">
-<a href="#about">About</a>
-<a href="#research">Research</a>
-<a href="#publications">Publications</a>
-<a href="blog/index.html">Blog</a>
-<!-- <a href="#teaching">Teaching</a> -->
-<!-- <a href="#misc">Misc</a> -->
-</div>
-<button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
-  <!-- Sun icon (light mode) -->
-  <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="12" cy="12" r="5"></circle>
-    <line x1="12" y1="1" x2="12" y2="3"></line>
-    <line x1="12" y1="21" x2="12" y2="23"></line>
-    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-    <line x1="1" y1="12" x2="3" y2="12"></line>
-    <line x1="21" y1="12" x2="23" y2="12"></line>
-    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-  </svg>
+<script>(function(){var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;})();</script>
+<nav class="topbar"><div class="topbar-in">
+  <a class="brand" href="#top">Wenxuan Ding</a>
+  <div class="nl">
+    <a href="#">About</a><a href="#publications">Publications</a><a href="blog/">Blog</a>
+    <button class="mode" type="button" aria-label="Switch light/dark mode" title="Switch light/dark mode"
+      onclick="var d=document.documentElement,t=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=t;localStorage.setItem('theme',t);">
+      <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2 12h2.2M19.8 12H22M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/></svg>
+    </button>
+  </div>
+</div></nav>
+<main class="page">
+<header class="hero2" id="top">
+  <h1>Wenxuan Ding</h1>
+  <p class="contact"><a href="mailto:wd2403@nyu.edu">Email</a> · <a href="https://scholar.google.com/citations?user=GyHBjwQAAAAJ">Google Scholar</a> · <a href="https://github.com/Wenwen-D">GitHub</a> · <a href="https://twitter.com/Wenxuan_Ding_">X </a> · <a href="data/CV_WenxuanDING.pdf">CV</a></p>
+</header>
 
-  <!-- Moon icon (dark mode) -->
-  <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M21 12.79A9 9 0 0 1 11.21 3a7 7 0 1 0 9.79 9.79z"></path>
-  </svg>
-</button>
+<section id="about" class="intro">
+  <div class="intro-text">
+  <p>I am a third-year PhD student at <a href="https://www.nyu.edu/">New York University</a> <a href="https://cims.nyu.edu/dynamic/">(Courant)</a>, working with <a href="https://gregdurrett.github.io/">Greg Durrett</a>. Prior to that, I did my Bachelor's at <a href="https://hkust.edu.hk/">the Hong Kong University of Science and Technology</a> with a CS major and a Math minor. </p>
+  <p> In summer 2026, I interned as an Applied Scientist at Amazon.</p>
+  <p> I have been fortunate to work with Professor <a href="https://home.cse.ust.hk/~yqsong/">Yangqiu Song</a> at HKUST and Professor <a href="https://homes.cs.washington.edu/~yuliats/">Yulia Tsvetkov</a> at University of Washington.</p>
+  <!-- <p class="note-small"><small>I spent the first year of my PhD at <a href="https://taur.cs.utexas.edu/">TAUR Lab @UT Austin</a> before moving to NYU.</small></p> -->
+  </div>
+  <img class="photo" src="images/profile.jpg" alt="Photo of Wenxuan Ding">
+</section>
+<p class="seeking">I am looking for research internships for Summer 2027.</p>
 
-
-</div>
-</div>
-<!-- About Section -->
-<div class="grid-container-header" id="about">
-<div class="grid-item"></div>
-<div class="grid-item">
-<p style="text-align:center;font-size:150%;font-weight:600;">Wenxuan Ding</p>
-<p>
-          I am a second year PhD student in Computer Science at <a href="https://www.nyu.edu/">New York University</a> <a href="https://cims.nyu.edu/dynamic/">(Courant Institute)</a>, working with <a href="https://gregdurrett.github.io/">Greg Durrett</a>.
-        </p>
-<p>
-          I spent the first year of my PhD at <a href="https://taur.cs.utexas.edu/">TAUR Lab @UT Austin</a> before transferring out.
-        </p>
-<p>
-          Previously, I received my Bachelor's degree at <a href="https://hkust.edu.hk/">The Hong Kong University of Science and Technology</a> with a major in CS and a minor in Math, where I worked with <a href="https://home.cse.ust.hk/~yqsong/">Yangqiu Song</a>. I also worked with <a href="https://homes.cs.washington.edu/~yuliats/">Yulia Tsvetkov</a> at University of Washington.
-        </p>
-<p style="text-align:center">
-
-<a href="mailto:wd2403@nyu.edu">Email</a> /
-          <a href="data/CV_WenxuanDING.pdf">CV</a> /
-          <a href="https://scholar.google.com/citations?user=GyHBjwQAAAAJ">Google Scholar</a> /
-          <a href="https://twitter.com/Wenxuan_Ding_">Twitter</a> /
-          <a href="https://github.com/Wenwen-D">Github</a>
-</p>
-</div>
-<div class="grid-item">
-<a href="images/IMG_0199_1.jpg"><img alt="profile photo" class="profile-photo" src="images/IMG_0199_1.jpg" style=""/></a>
-<!-- <a href="images/IMG_0199.jpg"><img alt="profile photo" class="profile-photo" src="images/IMG_0199.jpg" style=""/></a> -->
-</div>
-<div class="grid-item"></div>
-</div>
-<!-- Research Section -->
-<div class="grid-container-general" id="research">
-<div class="grid-item"></div>
-<div class="grid-item section-card">
-<p class="section-title">Research</p>
-I am generally interested in Natural Language Processing, with recent focus on:
-<ul>
-<li><b>Interaction 🎲</b> — how large language models leverage their internal priors and interact with the external environment efficiently via multi-turn communication, and how they interact with other models or agents</li>
-<li><b>Reasoning 🧩</b> — how models use and reason with knowledge, commonsense, and contextual information, and how to improve their reliability</li>
-<li><b>Beyond Scaling 🪜</b> — studying properties that do not naturally emerge with model size or more data, such as alignment, abstention, and generator-validator consistency</li>
-</ul>
-</div>
-<div class="grid-item"></div>
-</div>
-<!-- Publications Section -->
-<div class="grid-container-general" id="publications">
-<div class="grid-item"></div>
-<div class="grid-item section-card">
-<p class="section-title">Publications</p>
-<div class="grid-item"></div>
-
-<p>
-  <papertitle>Harness-Delta Attribution: Dissecting Gains From Harness Evolution</papertitle><br/>
-  <span class="authorlist"><u>Wenxuan Ding</u>, Qin Lu, Changlong Yu, Sha Li, Shuowei Jin, Xin Liu, Zhenyu Shi, Greg Durrett</span><br/>
-  <span class="venue"><em>arXiv</em>, 2026</span>
-  <a href="https://arxiv.org/abs/2610.22466" class="icon-btn">paper</a>
-  <a href="https://github.com/Wenwen-D/HarnessDeltaAttribution" class="icon-btn">code</a>
-</p>
-
-<p>
-  <papertitle>Calibrate-Then-Act: Cost-Aware Exploration in LLM Agents</papertitle><br/>
-  <span class="authorlist"><u>Wenxuan Ding</u>, Nicholas Tomlin, Greg Durrett</span><br/>
-  <span class="venue"><em>arXiv</em>, 2026</span>
-  <a href="https://arxiv.org/abs/2602.16699" class="icon-btn">paper</a>
-  <a href="https://github.com/NSF-Simons-CosmicAI-Institute/CalibrateThenAct" class="icon-btn">code</a>
-</p>
+<!-- <section id="research">
+  <h2>Research</h2>
+  <p>I study <b>LLM agents</b>: how they decide when to explore versus act, how they improve through better harnesses and collaboration, and how we can <b>measure</b> whether those improvements are real. Current threads:</p>
+  <ul class="themes"><li><b>Agents that act under cost and uncertainty.</b> When should an agent spend effort gathering information before committing? Making calibration and cost explicit in agent decisions.</li>
+<li><b>Evaluating agent progress honestly.</b> Separating generalizable improvement from overfitting and extra test-time compute when agent harnesses evolve.</li>
+<li><b>Multi-model collaboration and reliability.</b> Getting multiple LLMs to collaborate, compete, and abstain, and making those systems robust to bad actors.</li></ul>
+</section> -->
 
 
-<p>
-  <papertitle>MoCo: A One-Stop Shop for Model Collaboration Research</papertitle><br/>
-  <span class="authorlist">Shangbin Feng, Yuyang Bai, Ziyuan Yang, Yike Wang, Zhaoxuan Tan, Jiajie Yan, Zhenyu Lei, <u>Wenxuan Ding</u>, Weijia Shi, Haojin Wang, Zhenting Qi, Yuru Jiang, Heng Wang, Chengsong Huang, Yu Fei, Jihan Yao, Yilun Du, Luke Zettlemoyer, Yejin Choi, Yulia Tsvetkov</span><br/>
-  <span class="venue"><em>arXiv</em>, 2026</span>
-  <a href="https://arxiv.org/abs/2601.21257" class="icon-btn">paper</a>
-</p>
+<section id="publications">
+  <h2>Selected Publications</h2>
+  <p class="note"><sup>*</sup> equal contribution. Full list below and on <a href="https://scholar.google.com/citations?user=GyHBjwQAAAAJ">Google Scholar</a>.</p>
+  <ul class="pubs"><li class="pub">
+  <a class="ptitle" href="https://arxiv.org/abs/2610.22466">Harness-Delta Attribution: Dissecting Gains From Harness Evolution</a>
+  <div class="authors"><span class="me">Wenxuan Ding</span>, Qin Lu, Changlong Yu, Sha Li, Shuowei Jin, Xin Liu, Zhenyu Shi, Greg Durrett</div>
+  <div class="meta"><em>arXiv 2026</em>; <em><a class="venue-link" href="https://evalscience.org/2026fall-nyc/">Agent Evaluation Science Symposium</a>, Fall 2026</em> <span class="plinks"><a href="https://arxiv.org/abs/2610.22466">[paper]</a> <a href="https://github.com/Wenwen-D/HarnessDeltaAttribution">[code]</a> <a href="blog/harness-delta-attribution/">[blog]</a></span></div>
+</li>
+<li class="pub">
+  <a class="ptitle" href="https://arxiv.org/abs/2602.16699">Calibrate-Then-Act: Cost-Aware Exploration in LLM Agents</a>
+  <div class="authors"><span class="me">Wenxuan Ding</span>, Nicholas Tomlin, Greg Durrett</div>
+  <div class="meta"><em>arXiv 2026</em> <span class="plinks"><a href="https://arxiv.org/abs/2602.16699">[paper]</a> <a href="https://github.com/NSF-Simons-CosmicAI-Institute/CalibrateThenAct">[code]</a></span></div>
+</li>
+<li class="pub">
+  <a class="ptitle" href="https://arxiv.org/abs/2502.04506">When One LLM Drools, Multi-LLM Collaboration Rules</a>
+  <div class="authors">Shangbin Feng, <span class="me">Wenxuan Ding</span>, Alisa Liu, Zifeng Wang, Weijia Shi, Yike Wang, Zejiang Shen, Xiaochuang Han, Hunter Lang, Chen-Yu Lee, Tomas Pfister, Yejin Choi, Yulia Tsvetkov</div>
+  <div class="meta"><em>ACL 2026</em> <span class="award">Oral</span> <span class="plinks"><a href="https://arxiv.org/abs/2502.04506">[paper]</a></span></div>
+</li>
+<li class="pub">
+  <a class="ptitle" href="https://arxiv.org/abs/2504.11381">RankAlign: A Ranking View of the Generator-Validator Gap in Large Language Models</a>
+  <div class="authors">Juan Diego Rodriguez<sup>*</sup>, <span class="me">Wenxuan Ding</span><sup>*</sup>, Katrin Erk, Greg Durrett</div>
+  <div class="meta"><em>COLM 2025</em> <span class="plinks"><a href="https://arxiv.org/abs/2504.11381">[paper]</a> <a href="https://github.com/juand-r/rankalign">[code]</a></span></div>
+</li>
+<li class="pub">
+  <a class="ptitle" href="https://arxiv.org/abs/2402.00367">Don't Hallucinate, Abstain: Identifying LLM Knowledge Gaps via Multi-LLM Collaboration</a>
+  <div class="authors">Shangbin Feng, Weijia Shi, Yike Wang, <span class="me">Wenxuan Ding</span>, Vidhisha Balachandran, Yulia Tsvetkov</div>
+  <div class="meta"><em>ACL 2024</em> <span class="award">Outstanding Paper Award · Area Chair Award</span> <span class="plinks"><a href="https://arxiv.org/abs/2402.00367">[paper]</a> <a href="https://github.com/BunsenFeng/AbstainQA">[code]</a></span></div>
+</li>
+<li class="pub">
+  <a class="ptitle" href="https://arxiv.org/abs/2310.01290">Knowledge Crosswords: Geometric Knowledge Reasoning with Large Language Models</a>
+  <div class="authors"><span class="me">Wenxuan Ding</span><sup>*</sup>, Shangbin Feng<sup>*</sup>, Yuhan Liu, Zhaoxuan Tan, Vidhisha Balachandran, Tianxing He, Yulia Tsvetkov</div>
+  <div class="meta"><em>Findings of ACL 2024</em> <span class="plinks"><a href="https://arxiv.org/abs/2310.01290">[paper]</a> <a href="https://github.com/Wenwen-D/KnowledgeCrosswords">[code]</a></span></div>
+</li></ul>
+  <details class="allpubs"><summary>All publications (19)</summary><h3 class="year">Preprints</h3>
+<ul class="pubs"><li class="pub">
+  <a class="ptitle" href="https://arxiv.org/abs/2610.22466">Harness-Delta Attribution: Dissecting Gains From Harness Evolution</a>
+  <div class="authors"><span class="me">Wenxuan Ding</span>, Qin Lu, Changlong Yu, Sha Li, Shuowei Jin, Xin Liu, Zhenyu Shi, Greg Durrett</div>
+  <div class="meta"><em>arXiv 2026</em>; <em><a class="venue-link" href="https://evalscience.org/2026fall-nyc/">Agent Evaluation Science Symposium</a>, Fall 2026</em> <span class="plinks"><a href="https://arxiv.org/abs/2610.22466">[paper]</a> <a href="https://github.com/Wenwen-D/HarnessDeltaAttribution">[code]</a> <a href="blog/harness-delta-attribution/">[blog]</a></span></div>
+</li>
+<li class="pub">
+  <a class="ptitle" href="https://arxiv.org/abs/2602.16699">Calibrate-Then-Act: Cost-Aware Exploration in LLM Agents</a>
+  <div class="authors"><span class="me">Wenxuan Ding</span>, Nicholas Tomlin, Greg Durrett</div>
+  <div class="meta"><em>arXiv 2026</em> <span class="plinks"><a href="https://arxiv.org/abs/2602.16699">[paper]</a> <a href="https://github.com/NSF-Simons-CosmicAI-Institute/CalibrateThenAct">[code]</a></span></div>
+</li>
+<li class="pub">
+  <a class="ptitle" href="https://arxiv.org/abs/2601.21257">MoCo: A One-Stop Shop for Model Collaboration Research</a>
+  <div class="authors">Shangbin Feng, Yuyang Bai, Ziyuan Yang, Yike Wang, Zhaoxuan Tan, Jiajie Yan, Zhenyu Lei, <span class="me">Wenxuan Ding</span>, Weijia Shi, Haojin Wang, Zhenting Qi, Yuru Jiang, Heng Wang, Chengsong Huang, Yu Fei, Jihan Yao, Yilun Du, Luke Zettlemoyer, Yejin Choi, Yulia Tsvetkov</div>
+  <div class="meta"><em>arXiv 2026</em> <span class="plinks"><a href="https://arxiv.org/abs/2601.21257">[paper]</a></span></div>
+</li></ul>
+<h3 class="year">2026</h3>
+<ul class="pubs"><li class="pub">
+  <a class="ptitle" href="https://arxiv.org/abs/2602.05176">Among Us: Measuring and Mitigating Malicious Contributions in Model Collaboration Systems</a>
+  <div class="authors">Ziyuan Yang<sup>*</sup>, <span class="me">Wenxuan Ding</span><sup>*</sup>, Shangbin Feng<sup>*</sup>, Yulia Tsvetkov</div>
+  <div class="meta"><em>ACL 2026</em> <span class="award">Senior Area Chair Award · Oral</span> <span class="plinks"><a href="https://arxiv.org/abs/2602.05176">[paper]</a></span></div>
+</li>
+<li class="pub">
+  <a class="ptitle" href="https://arxiv.org/abs/2502.04506">When One LLM Drools, Multi-LLM Collaboration Rules</a>
+  <div class="authors">Shangbin Feng, <span class="me">Wenxuan Ding</span>, Alisa Liu, Zifeng Wang, Weijia Shi, Yike Wang, Zejiang Shen, Xiaochuang Han, Hunter Lang, Chen-Yu Lee, Tomas Pfister, Yejin Choi, Yulia Tsvetkov</div>
+  <div class="meta"><em>ACL 2026</em> <span class="award">Oral</span> <span class="plinks"><a href="https://arxiv.org/abs/2502.04506">[paper]</a></span></div>
+</li>
+<li class="pub">
+  <a class="ptitle" href="https://arxiv.org/abs/2601.19202">Do Images Speak Louder than Words? Investigating the Effect of Textual Misinformation in VLMs</a>
+  <div class="authors">Chi Zhang, <span class="me">Wenxuan Ding</span>, Jiale Liu, Mingrui Wu, Qingyun Wu, Ray Mooney</div>
+  <div class="meta"><em>EACL 2026</em> <span class="plinks"><a href="https://arxiv.org/abs/2601.19202">[paper]</a></span></div>
+</li></ul>
+<h3 class="year">2025</h3>
+<ul class="pubs"><li class="pub">
+  <a class="ptitle" href="https://arxiv.org/abs/2506.04721">Sparta Alignment: Collectively Aligning Multiple Language Models through Combat</a>
+  <div class="authors">Yuru Jiang<sup>*</sup>, <span class="me">Wenxuan Ding</span><sup>*</sup>, Shangbin Feng<sup>*</sup>, Greg Durrett, Yulia Tsvetkov</div>
+  <div class="meta"><em>NeurIPS 2025</em> <span class="plinks"><a href="https://arxiv.org/abs/2506.04721">[paper]</a> <a href="https://github.com/yurujiang2003/sparta">[code]</a></span></div>
+</li>
+<li class="pub">
+  <a class="ptitle" href="https://arxiv.org/abs/2505.13444">ChartMuseum: Testing Visual Reasoning Capabilities of Large Vision-Language Models</a>
+  <div class="authors">Liyan Tang, Grace Kim, Xinyu Zhao, Thom Lake, <span class="me">Wenxuan Ding</span>, Fangcong Yin, Prasann Singhal, Manya Wadhwa, Zeyu Leo Liu, Zayne Sprague, Ramya Namuduri, Bodun Hu, Juan Diego Rodriguez, Puyuan Peng, Greg Durrett</div>
+  <div class="meta"><em>NeurIPS 2025</em> <span class="plinks"><a href="https://arxiv.org/abs/2505.13444">[paper]</a> <a href="https://github.com/Liyan06/ChartMuseum">[code]</a></span></div>
+</li>
+<li class="pub">
+  <a class="ptitle" href="https://arxiv.org/abs/2504.11381">RankAlign: A Ranking View of the Generator-Validator Gap in Large Language Models</a>
+  <div class="authors">Juan Diego Rodriguez<sup>*</sup>, <span class="me">Wenxuan Ding</span><sup>*</sup>, Katrin Erk, Greg Durrett</div>
+  <div class="meta"><em>COLM 2025</em> <span class="plinks"><a href="https://arxiv.org/abs/2504.11381">[paper]</a> <a href="https://github.com/juand-r/rankalign">[code]</a></span></div>
+</li>
+<li class="pub">
+  <a class="ptitle" href="https://arxiv.org/abs/2406.10885">On the Role of Entity and Event Level Conceptualization in Generalizable Reasoning: A Survey of Tasks, Methods, Applications, and Future Directions</a>
+  <div class="authors">Weiqi Wang, Tianqing Fang, Haochen Shi, Baixuan Xu, <span class="me">Wenxuan Ding</span>, Liyu Zhang, Wei Fan, Jiaxin Bai, Haoran Li, Xin Liu, Yangqiu Song</div>
+  <div class="meta"><em>Findings of EMNLP 2025</em> <span class="plinks"><a href="https://arxiv.org/abs/2406.10885">[paper]</a></span></div>
+</li>
+<li class="pub">
+  <a class="ptitle" href="https://arxiv.org/abs/2410.11055">Varying Shades of Wrong: Aligning LLMs with Wrong Answers Only</a>
+  <div class="authors">Jihan Yao<sup>*</sup>, <span class="me">Wenxuan Ding</span><sup>*</sup>, Shangbin Feng<sup>*</sup>, Lucy Lu Wang, Yulia Tsvetkov</div>
+  <div class="meta"><em>ICLR 2025</em> <span class="plinks"><a href="https://arxiv.org/abs/2410.11055">[paper]</a> <a href="https://github.com/yaojh18/Varying-Shades-of-Wrong">[code]</a></span></div>
+</li></ul>
+<h3 class="year">2024</h3>
+<ul class="pubs"><li class="pub">
+  <a class="ptitle" href="https://arxiv.org/abs/2406.15948">Teaching LLMs to Abstain across Languages via Multilingual Feedback</a>
+  <div class="authors">Shangbin Feng, Weijia Shi, Yike Wang, <span class="me">Wenxuan Ding</span>, Orevaoghene Ahia, Shuyue Stella Li, Vidhisha Balachandran, Sunayana Sitaram, Yulia Tsvetkov</div>
+  <div class="meta"><em>EMNLP 2024</em> <span class="plinks"><a href="https://arxiv.org/abs/2406.15948">[paper]</a> <a href="https://github.com/BunsenFeng/M-AbstainQA">[code]</a></span></div>
+</li>
+<li class="pub">
+  <a class="ptitle" href="https://arxiv.org/abs/2406.10173">IntentionQA: A Benchmark for Evaluating Purchase Intention Comprehension Abilities of Language Models in E-commerce</a>
+  <div class="authors"><span class="me">Wenxuan Ding</span><sup>*</sup>, Weiqi Wang<sup>*</sup>, Sze Heng Douglas Kwok, Minghao Liu, Tianqing Fang, Jiaxin Bai, Xin Liu, Changlong Yu, Zheng Li, Chen Luo, Qingyu Yin, Bing Yin, Junxian He, Yangqiu Song</div>
+  <div class="meta"><em>Findings of EMNLP 2024</em> <span class="plinks"><a href="https://arxiv.org/abs/2406.10173">[paper]</a> <a href="https://github.com/HKUST-KnowComp/IntentionQA">[code]</a></span></div>
+</li>
+<li class="pub">
+  <a class="ptitle" href="https://arxiv.org/abs/2406.10701">MIND: Multimodal Shopping Intention Distillation from Large Vision-language Models for E-commerce Purchase Understanding</a>
+  <div class="authors">Baixuan Xu<sup>*</sup>, Weiqi Wang<sup>*</sup>, Haochen Shi, <span class="me">Wenxuan Ding</span>, Huihao Jing, Tianqing Fang, Jiaxin Bai, Xin Liu, Changlong Yu, Zheng Li, Chen Luo, Qingyu Yin, Bing Yin, Long Chen, Yangqiu Song</div>
+  <div class="meta"><em>EMNLP 2024</em> <span class="plinks"><a href="https://arxiv.org/abs/2406.10701">[paper]</a> <a href="https://github.com/HKUST-KnowComp/MIND_Distillation">[code]</a></span></div>
+</li>
+<li class="pub">
+  <a class="ptitle" href="https://arxiv.org/abs/2402.00367">Don't Hallucinate, Abstain: Identifying LLM Knowledge Gaps via Multi-LLM Collaboration</a>
+  <div class="authors">Shangbin Feng, Weijia Shi, Yike Wang, <span class="me">Wenxuan Ding</span>, Vidhisha Balachandran, Yulia Tsvetkov</div>
+  <div class="meta"><em>ACL 2024</em> <span class="award">Outstanding Paper Award · Area Chair Award</span> <span class="plinks"><a href="https://arxiv.org/abs/2402.00367">[paper]</a> <a href="https://github.com/BunsenFeng/AbstainQA">[code]</a></span></div>
+</li>
+<li class="pub">
+  <a class="ptitle" href="https://arxiv.org/abs/2401.07286">CANDLE: Iterative Conceptualization and Instantiation Distillation from Large Language Models for Commonsense Reasoning</a>
+  <div class="authors">Weiqi Wang, Tianqing Fang, Chunyang Li, Haochen Shi, <span class="me">Wenxuan Ding</span>, Baixuan Xu, Zhaowei Wang, Jiaxin Bai, Xin Liu, Cheng Jiayang, Chunkit Chan, Yangqiu Song</div>
+  <div class="meta"><em>ACL 2024</em> <span class="plinks"><a href="https://arxiv.org/abs/2401.07286">[paper]</a> <a href="https://github.com/HKUST-KnowComp/CANDLE">[code]</a></span></div>
+</li>
+<li class="pub">
+  <a class="ptitle" href="https://arxiv.org/abs/2310.01290">Knowledge Crosswords: Geometric Knowledge Reasoning with Large Language Models</a>
+  <div class="authors"><span class="me">Wenxuan Ding</span><sup>*</sup>, Shangbin Feng<sup>*</sup>, Yuhan Liu, Zhaoxuan Tan, Vidhisha Balachandran, Tianxing He, Yulia Tsvetkov</div>
+  <div class="meta"><em>Findings of ACL 2024</em> <span class="plinks"><a href="https://arxiv.org/abs/2310.01290">[paper]</a> <a href="https://github.com/Wenwen-D/KnowledgeCrosswords">[code]</a></span></div>
+</li></ul>
+<h3 class="year">2023</h3>
+<ul class="pubs"><li class="pub">
+  <a class="ptitle" href="https://aclanthology.org/2023.findings-emnlp.902/">CAR: Conceptualization-Augmented Reasoner for Zero-Shot Commonsense Question Answering</a>
+  <div class="authors">Weiqi Wang<sup>*</sup>, Tianqing Fang<sup>*</sup>, <span class="me">Wenxuan Ding</span>, Baixuan Xu, Xin Liu, Yangqiu Song, Antoine Bosselut</div>
+  <div class="meta"><em>Findings of EMNLP 2023</em> <span class="plinks"><a href="https://aclanthology.org/2023.findings-emnlp.902/">[paper]</a> <a href="https://github.com/HKUST-KnowComp/CAR">[code]</a></span></div>
+</li>
+<li class="pub">
+  <a class="ptitle" href="https://aclanthology.org/2023.findings-emnlp.1023/">QADYNAMICS: Training Dynamics-Driven Synthetic QA Diagnostic for Zero-Shot Commonsense Question Answering</a>
+  <div class="authors">Haochen Shi<sup>*</sup>, Weiqi Wang<sup>*</sup>, Tianqing Fang, Baixuan Xu, <span class="me">Wenxuan Ding</span>, Xin Liu, Yangqiu Song</div>
+  <div class="meta"><em>Findings of EMNLP 2023</em> <span class="plinks"><a href="https://aclanthology.org/2023.findings-emnlp.1023/">[paper]</a> <a href="https://github.com/HKUST-KnowComp/QaDynamics">[code]</a></span></div>
+</li></ul>
+</details>
+</section>
 
+<section id="teaching">
+  <h2>Teaching</h2>
+  <ul class="plain">
+    <li>Section Leader of <a href="https://gregdurrett.github.io/courses/fa2026/">DS-GA 1011 - Natural Language Processing with Representation Learning</a> (Fall 2026)</li>
+    <li>Teaching Assistant of <a href="https://course.cse.ust.hk/comp2211/">COMP 2211 - Exploring Artificial Intelligence</a> (Spring 2023)</li>
+  </ul>
+</section>
 
-<p>
-  <papertitle>Among Us: Measuring and Mitigating Malicious Contributions in Model Collaboration Systems</papertitle><br/>
-  <span class="authorlist">Ziyuan Yang, <u>Wenxuan Ding</u>, Shangbin Feng, Yulia Tsvetkov</span><br/>
-  <span class="venue"><em>ACL</em>, 2026</span>
-  <a href="https://arxiv.org/abs/2602.05176" class="icon-btn">paper</a>
-</p>
+<section id="misc">
+  <h2>Misc</h2>
+  <ul class="plain"><li>My Chinese name is 丁文萱.</li></ul>
+</section>
 
-<p>
-  <papertitle>When One LLM Drools, Multi-LLM Collaboration Rules</papertitle><br/>
-  <span class="authorlist">Shangbin Feng, <u>Wenxuan Ding</u>, Alisa Liu, Zifeng Wang, Weijia Shi, Yike Wang, Zejiang Shen, Xiaochuang Han, Hunter Lang, Chen-Yu Lee, Tomas Pfister, Yejin Choi, Yulia Tsvetkov</span><br/>
-  <span class="venue"><em>ACL</em>, 2026</span>
-  <a href="https://arxiv.org/abs/2502.04506" class="icon-btn">paper</a>
-</p>
-
-
-
-
-<p>
-  <papertitle>Do Images Speak Louder than Words? Investigating the Effect of Textual Misinformation in VLMs</papertitle><br/>
-  <span class="authorlist">Chi Zhang, <u>Wenxuan Ding</u>, Jiale Liu, Mingrui Wu, Qingyun Wu, Ray Mooney</span><br/>
-  <span class="venue"><em>EACL</em>, 2026</span>
-  <a href="https://arxiv.org/abs/2601.19202" class="icon-btn">paper</a>
-</p>
-
-
-<p>
-  <papertitle>ChartMuseum: Testing Visual Reasoning Capabilities of Large Vision-Language Models</papertitle><br/>
-  <span class="authorlist">Liyan Tang, Grace Kim, Xinyu Zhao, Thom Lake, <u>Wenxuan Ding</u>, Fangcong Yin, Prasann Singhal, Manya Wadhwa, Zeyu Liu, Zayne Sprague, Ramya Namuduri, Bodun Hu, Juan Rodriguez, Puyuan Peng, Greg Durrett</span><br/>
-  <span class="venue"><em>NeurIPS</em>, 2025</span>
-  <a href="https://arxiv.org/abs/2505.13444" class="icon-btn">paper</a>
-  <a href="https://github.com/Liyan06/ChartMuseum" class="icon-btn">code</a>
-</p>
-
-<p>
-  <papertitle>Sparta Alignment: Collectively Aligning Multiple Language Models through Combat</papertitle><br/>
-  <span class="authorlist">Yuru Jiang*, <u>Wenxuan Ding*</u>, Shangbin Feng*, Greg Durrett, Yulia Tsvetkov</span><br/>
-  <span class="venue"><em>NeurIPS</em>, 2025</span>
-  <a href="https://arxiv.org/abs/2506.04721" class="icon-btn">paper</a>
-  <a href="https://github.com/yurujiang2003/sparta" class="icon-btn">code</a>
-</p>
-
-<p>
-  <papertitle>RankAlign: A Ranking View of the Generator-Validator Gap in Large Language Models</papertitle><br/>
-  <span class="authorlist">Juan Diego Rodriguez*, <u>Wenxuan Ding*</u>, Katrin Erk, Greg Durrett</span><br/>
-  <span class="venue"><em>COLM</em>, 2025</span>
-  <a href="https://arxiv.org/abs/2504.11381" class="icon-btn">paper</a>
-  <a href="https://github.com/juand-r/rankalign" class="icon-btn">code</a>
-</p>
-
-
-
-<p>
-  <papertitle>On the Role of Entity and Event Level Conceptualization in Generalizable Reasoning: A Survey of Tasks, Methods, Applications, and Future Directions</papertitle><br/>
-  <span class="authorlist">Weiqi Wang, Tianqing Fang, Haochen Shi, Baixuan Xu, <u>Wenxuan Ding*</u>, Liyu Zhang, Wei Fan, Jiaxin Bai, Haoran Li, Xin Liu, Yangqiu Song</span><br/>
-  <span class="venue"><em>Findings of EMNLP</em>, 2025</span>
-  <a href="https://arxiv.org/abs/2406.10885" class="icon-btn">paper</a>
-</p>
-
-<p>
-  <papertitle>Varying Shades of Wrong: Aligning LLMs with Wrong Answers Only</papertitle><br/>
-  <span class="authorlist">Jihan Yao*, <u>Wenxuan Ding*</u>, Shangbin Feng*, Lucy Lu Wang, Yulia Tsvetkov</span><br/>
-  <span class="venue"><em>ICLR</em>, 2025</span>
-  <a href="https://arxiv.org/abs/2410.11055" class="icon-btn">paper</a>
-  <a href="https://github.com/yaojh18/Varying-Shades-of-Wrong" class="icon-btn">code</a>
-</p>
-
-<p>
-  <papertitle>Teaching LLMs to Abstain across Languages via Multilingual Feedback</papertitle><br/>
-  <span class="authorlist">Shangbin Feng, Weijia Shi, Yike Wang, <u>Wenxuan Ding</u>, Orevaoghene Ahia, Shuyue Stella Li, Vidhisha Balachandran, Sunayana Sitaram, Yulia Tsvetkov</span><br/>
-  <span class="venue"><em>EMNLP</em>, 2024</span>
-  <a href="https://arxiv.org/abs/2406.15948" class="icon-btn">paper</a>
-  <a href="https://github.com/BunsenFeng/M-AbstainQA" class="icon-btn">code</a>
-</p>
-
-<p>
-  <papertitle>IntentionQA: A Benchmark for Evaluating Purchase Intention Comprehension Abilities of Language Models in E-commerce</papertitle><br/>
-  <span class="authorlist"><u>Wenxuan Ding*</u>, Weiqi Wang*, Sze Heng Douglas Kwok, Minghao Liu, Tianqing Fang, Jiaxin Bai, Xin Liu, Changlong Yu, Zheng Li, Chen Luo, Qingyu Yin, Bing Yin, Junxian He, Yangqiu Song</span><br/>
-  <span class="venue"><em>Findings of EMNLP</em>, 2024</span>
-  <a href="https://arxiv.org/abs/2406.10173" class="icon-btn">paper</a>
-  <a href="https://github.com/HKUST-KnowComp/IntentionQA" class="icon-btn">code</a>
-</p>
-
-<p>
-  <papertitle>MIND: Multimodal Shopping Intention Distillation from Large Vision-language Models for E-commerce Purchase Understanding</papertitle><br/>
-  <span class="authorlist">Baixuan Xu*, Weiqi Wang*, Haochen Shi, <u>Wenxuan Ding</u>, Huihao Jing, Tianqing Fang, Jiaxin Bai, Xin Liu, Changlong Yu, Zheng Li, Chen Luo, Qingyu Yin, Bing Yin, Long Chen, Yangqiu Song</span><br/>
-  <span class="venue"><em>EMNLP</em>, 2024</span>
-  <a href="https://arxiv.org/abs/2406.10701" class="icon-btn">paper</a>
-  <a href="https://github.com/HKUST-KnowComp/MIND_Distillation" class="icon-btn">code</a>
-</p>
-
-<p>
-  <papertitle>Don't Hallucinate, Abstain: Identifying LLM Knowledge Gaps via Multi-LLM Collaboration</papertitle><br/>
-  <span class="authorlist">Shangbin Feng, Weijia Shi, Yike Wang, <u>Wenxuan Ding</u>, Vidhisha Balachandran, Yulia Tsvetkov</span><br/>
-  <span class="venue"><em>ACL</em>, 2024</span>
-  <span style="color:#fb0f78;">🌟 Area Chair Award; 🌟 Outstanding Paper Award</span>
-  <a href="https://arxiv.org/abs/2402.00367" class="icon-btn">paper</a>
-  <a href="https://github.com/BunsenFeng/AbstainQA" class="icon-btn">code</a>
-</p>
-
-<p>
-  <papertitle>CANDLE: Iterative Conceptualization and Instantiation Distillation from Large Language Models for Commonsense Reasoning</papertitle><br/>
-  <span class="authorlist">Weiqi Wang, Tianqing Fang, Chunyang Li, Haochen Shi, <u>Wenxuan Ding</u>, Baixuan Xu, Zhaowei Wang, Jiaxin Bai, Xin Liu, Jiayang Cheng, Chunkit Chan, Yangqiu Song</span><br/>
-  <span class="venue"><em>ACL</em>, 2024</span>
-  <a href="https://arxiv.org/abs/2401.07286" class="icon-btn">paper</a>
-  <a href="https://github.com/HKUST-KnowComp/CANDLE" class="icon-btn">code</a>
-</p>
-
-<p>
-  <papertitle>Knowledge Crosswords: Geometric Knowledge Reasoning with Large Language Models</papertitle><br/>
-  <span class="authorlist"><u>Wenxuan Ding*</u>, Shangbin Feng*, Yuhan Liu, Zhaoxuan Tan, Vidhisha Balachandran, Tianxing He, Yulia Tsvetkov</span><br/>
-  <span class="venue"><em>Findings of ACL</em>, 2024</span>
-  <a href="https://arxiv.org/abs/2310.01290" class="icon-btn">paper</a>
-  <a href="https://github.com/Wenwen-D/KnowledgeCrosswords" class="icon-btn">code</a>
-</p>
-
-<p>
-  <papertitle>CAR: Conceptualization-Augmented Reasoner for Zero-Shot Commonsense Question Answering</papertitle><br/>
-  <span class="authorlist">Weiqi Wang, Tianqing Fang, <u>Wenxuan Ding</u>, Baixuan Xu, Xin Liu, Yangqiu Song, Antoine Bosselut</span><br/>
-  <span class="venue"><em>Findings of EMNLP</em>, 2023</span>
-  <a href="https://aclanthology.org/2023.findings-emnlp.902/" class="icon-btn">paper</a>
-  <a href="https://github.com/HKUST-KnowComp/CAR" class="icon-btn">code</a>
-</p>
-
-<p>
-  <papertitle>QADYNAMICS: Training Dynamics-Driven Synthetic QA Diagnostic for Zero-Shot Commonsense Question Answering</papertitle><br/>
-  <span class="authorlist">Haochen Shi, Weiqi Wang, Tianqing Fang, Baixuan Xu, <u>Wenxuan Ding</u>, Xin Liu, Yangqiu Song</span><br/>
-  <span class="venue"><em>Findings of EMNLP</em>, 2023</span>
-  <a href="https://aclanthology.org/2023.findings-emnlp.1023/" class="icon-btn">paper</a>
-  <a href="https://github.com/HKUST-KnowComp/QaDynamics" class="icon-btn">code</a>
-</p>
-
-<div class="grid-item"></div>
-</div>
-</div>
-<!-- Blog Section -->
-<div class="grid-container-general" id="blog">
-<div class="grid-item"></div>
-<div class="grid-item section-card">
-<p class="section-title">Blog</p>
-<p>
-  <papertitle><a href="blog/harness-delta-attribution/">What Evolves When We Talk About Harness Evolution?</a></papertitle><br/>
-  <span class="authorlist">Harness evolution makes benchmark scores rise, but the score is not the whole story. We decompose each observed gain into overfitting, test-time scaling, and generalizable improvement — and find much of it does not transfer.</span><br/>
-  <a href="blog/harness-delta-attribution/" class="icon-btn">post</a>
-  <a href="https://github.com/Wenwen-D/HarnessDeltaAttribution" class="icon-btn">code</a>
-</p>
-<div class="grid-item"></div>
-</div>
-<div class="grid-item"></div>
-</div>
-<!-- Teaching Section -->
-<div class="grid-container-general" id="teaching">
-<div class="grid-item"></div>
-<div class="grid-item section-card">
-<p class="section-title">Teaching</p>
-<ul><li>Undergraduate Teaching Assistant of <a href="https://course.cse.ust.hk/comp2211/">COMP2211 Exploring Artificial Intelligence</a> (Fall 2023)</li></ul>
-</div>
-<div class="grid-item"></div>
-</div>
-<!-- Misc Section -->
-<div class="grid-container-general" id="misc">
-<div class="grid-item"></div>
-<div class="grid-item section-card">
-<p class="section-title">Misc</p>
-<ul><li>My Chinese name is 丁文萱.</li></ul>
-</div>
-<div class="grid-item"></div>
-</div>
-
-<script>
-  const toggle = document.getElementById("theme-toggle");
-  const root = document.documentElement;
-
-  // Initialize theme
-  const savedTheme = localStorage.getItem("theme");
-  if (savedTheme === "dark") root.classList.add("dark");
-
-  toggle.addEventListener("click", () => {
-    root.classList.toggle("dark");
-    const isDark = root.classList.contains("dark");
-    localStorage.setItem("theme", isDark ? "dark" : "light");
-  });
-</script>
-
+<footer>Last updated December 2026</footer>
+</main>
 </body>
 </html>
