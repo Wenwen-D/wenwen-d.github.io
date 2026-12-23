@@ -1,57 +1,27 @@
-:root{--ink:#1f1f1f;--muted:#666;--rule:#e6e2dc;--accent:#57068c;--award:#a4371f;--bg:#fdfcfa}
+/* ============ Base ============ */
+:root{--ink:#1f1f1f;--muted:#666;--rule:#e6e2dc;--accent:#57068c;--award:#a4371f;--bg:#fdfcfa;--bar:rgba(253,252,250,.88)}
+html[data-theme=dark]{color-scheme:dark;--ink:#e9e6e1;--muted:#a19c95;--rule:#3e3b37;--accent:#c7a4ef;--award:#f0957a;--bg:#252422;--bar:rgba(37,36,34,.88)}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,"Times New Roman",serif}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Source Serif 4",Georgia,"Times New Roman",serif;scroll-padding-top:64px}
 a{color:var(--accent);text-decoration:none}
 a:hover{text-decoration:underline;text-underline-offset:3px}
-.page{max-width:860px;margin:0 auto;padding:64px 28px 40px}
-.hero{display:flex;gap:36px;align-items:center;justify-content:space-between;margin-bottom:28px}
-h1{font-size:40px;line-height:1.1;margin:0 0 10px;font-weight:700;letter-spacing:-.01em}
-.role{margin:0 0 14px;color:var(--muted);font-size:17px}
-.contact{margin:0;font-size:15.5px}
-.photo{width:150px;height:150px;border-radius:50%;object-fit:cover;object-position:50% 25%;flex:none}
+.page{max-width:920px;margin:0 auto;padding:44px 28px 40px}
+h1{font-size:36px;line-height:1.1;margin:0 0 10px;font-weight:700;letter-spacing:-.01em}
 section{margin-top:34px}
-h2{font-size:15px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
-   margin:0 0 14px;padding-bottom:8px;border-bottom:1px solid var(--rule)}
-.seeking{border-left:3px solid var(--accent);padding:2px 0 2px 14px;font-style:italic}
-.themes{padding-left:20px;margin:8px 0}.themes li{margin:6px 0}
-.news{list-style:none;padding:0;margin:0}
-.news li{display:grid;grid-template-columns:88px 1fr;gap:12px;margin:7px 0;font-size:16px}
-.date{color:var(--muted);font-variant-numeric:tabular-nums;font-size:14.5px;padding-top:2px}
-details summary{cursor:pointer;color:var(--accent);font-size:15px;margin:10px 0}
-.note{color:var(--muted);font-size:14.5px;margin:-4px 0 12px}
-.pubs{list-style:none;padding:0;margin:0}
-.pub{margin:0 0 18px}
-.ptitle{color:var(--ink);font-weight:600;display:block;line-height:1.35}
-.authors{font-size:15.5px;color:#3a3a3a}
-.me{font-weight:700;text-decoration:underline;text-decoration-color:#c8b6d6;text-underline-offset:3px}
-.meta{font-size:15px;color:var(--muted)}
-.award{color:var(--award);font-variant:small-caps;letter-spacing:.02em;font-weight:600;margin-left:6px}
-.plinks{margin-left:6px}.plinks a{font-size:14px}
-.year{font-size:16px;margin:22px 0 10px;color:var(--ink)}
-.plain{padding-left:20px}.plain li{margin:4px 0}
-footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);color:var(--muted);font-size:14px}
-@media (max-width:600px){
-  .page{padding:36px 20px}
-  .hero{flex-direction:column-reverse;align-items:flex-start;gap:18px}
-  .photo{width:112px;height:112px}
-  h1{font-size:32px}
-  .news li{grid-template-columns:1fr;gap:0}
-}
-
-/* ---- V1.2 top bar ---- */
-html{scroll-behavior:smooth}
-body{scroll-padding-top:64px}
 section,#top{scroll-margin-top:72px}
+h2{font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
+   margin:0 0 14px;padding-bottom:8px;border-bottom:1px solid var(--rule)}
+
+/* ============ Top bar ============ */
 .topbar{position:sticky;top:0;z-index:10;background:var(--bar);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
-.topbar-in{max-width:860px;margin:0 auto;padding:12px 28px;display:flex;align-items:baseline;justify-content:space-between;gap:20px}
-.brand{color:#4a4744;font-weight:500;font-size:15px;white-space:nowrap}
-html[data-theme=dark] .brand{color:#d3cec7}
+.topbar-in{max-width:920px;margin:0 auto;padding:12px 28px;display:flex;align-items:baseline;justify-content:space-between;gap:20px}
+.brand{color:#4a4744;font-weight:500;font-size:14px;white-space:nowrap}
 .brand:hover{text-decoration:none;color:var(--accent)}
-.nl{display:flex;gap:22px;font-size:15px;align-items:center}
-:root{--bar:rgba(253,252,250,.88)}
-/* rounded-square photo */
-.photo{border-radius:14px;object-position:50% 30%}
+html[data-theme=dark] .brand{color:#d3cec7}
+.nl{display:flex;gap:22px;font-size:14px;align-items:center}
+.nl a{color:var(--muted)}
+.nl a:hover{color:var(--accent);text-decoration:none}
 /* light/dark toggle */
 .mode{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;margin-left:-4px;padding:0;
       border:1px solid var(--rule);border-radius:8px;background:transparent;color:var(--muted);cursor:pointer}
@@ -60,59 +30,73 @@ html[data-theme=dark] .brand{color:#d3cec7}
 .mode .sun{display:none}
 html[data-theme=dark] .mode .sun{display:block}
 html[data-theme=dark] .mode .moon{display:none}
-/* dark palette */
-html[data-theme=dark]{color-scheme:dark;--ink:#e9e6e1;--muted:#a19c95;--rule:#3e3b37;--accent:#c7a4ef;--award:#f0957a;--bg:#252422;--bar:rgba(37,36,34,.88)}
-html[data-theme=dark] .authors{color:#cfcac3}
-html[data-theme=dark] .me{text-decoration-color:#6d5a85}
-html[data-theme=dark] .photo{filter:brightness(.92)}
-.nl a{color:var(--muted)}
-.nl a:hover{color:var(--accent);text-decoration:none}
-.page{padding-top:44px}
-/* intro: text left, larger photo right */
-.hero2 h1{margin-bottom:8px}
-.hero2 .contact{margin:0 0 6px}
-.intro{display:flex;gap:32px;align-items:flex-start;margin-top:22px}
-.intro-text{flex:1;min-width:0}
+
+/* ============ Name + contact links ============ */
+.contact{margin:0;font-size:14.5px}
+.hero2 h1{margin:0 0 8px}
+.hero2 .contact{margin:0 0 6px;line-height:1.2}
+.contact a + a::before{content:"\00b7";color:var(--muted);margin:0 10px;display:inline-block}
+
+/* ============ Intro: bio + interests beside the photo ============ */
+.intro{margin-top:22px}
 .intro-text p:first-child{margin-top:0}
-.intro .photo{width:240px;height:240px;margin-right:24px;margin-top:4px}
-/* desktop: photo's bottom lines up with the last intro line; its top rises into the empty space beside the name */
-@media (min-width:601px){
-  .intro{position:relative;display:block}
-  .intro-text{padding-right:296px}
-  .intro-text p:last-child{margin-bottom:0}
-  .intro .photo{position:absolute;right:0;bottom:6px;margin:0 24px 0 0}
-}
-.seeking{margin-top:22px}
-/* light background tint for the internship line */
-.seeking{background:#f9f6fc;padding:10px 16px;border-radius:0 8px 8px 0}
-html[data-theme=dark] .seeking{background:#2b2830}
+.intro-text b{font-weight:600}
+.themes{padding-left:20px;margin:8px 0}
+.themes li{margin:6px 0}
+.themes b{font-weight:600}
+.photo{border-radius:14px;object-fit:cover;object-position:50% 30%;flex:none}
+html[data-theme=dark] .photo{filter:brightness(.92)}
 .note-small{color:var(--muted)}
-.note-small small{font-size:14.5px}
-@media (max-width:600px){
-  .intro{flex-direction:column-reverse;gap:16px}
-  .intro .photo{width:180px;height:180px;margin-right:0}
+.note-small small{font-size:13.5px}
+/* desktop: one row, photo on the right, vertically centred against bio + interests */
+@media (min-width:601px){
+  .intro-row{display:flex;gap:32px;align-items:stretch;margin-bottom:16px}
+  .intro-row-text{flex:1;min-width:0}
+  .intro-row-text > ul:last-child{margin-bottom:0}
+  .intro-row .photo{width:260px;height:260px;align-self:center;margin:0 24px 0 0;object-position:50% 35%}
+  .intro-text p:last-child{margin-bottom:0}
 }
+/* phones: photo on top, then bio + interests, then the rest */
 @media (max-width:600px){
-  .topbar-in{flex-direction:column;align-items:flex-start;gap:4px;padding:10px 20px}
-  .nl{gap:16px;font-size:14.5px;overflow-x:auto;max-width:100%;white-space:nowrap;scrollbar-width:none}
-  .nl::-webkit-scrollbar{display:none}
-  .page{padding-top:28px}
+  .intro-text,.intro-row{display:flex;flex-direction:column}
+  .intro-row .photo{order:-1;width:180px;height:180px;margin:0 0 16px}
+  .intro-text > p{margin:0 0 14px}
+  .intro-row-text > ul:last-child{margin-bottom:14px}
 }
 
-/* ---- V1.2 smaller type (about 6% down) ---- */
-body{font-size:16px}
-h1{font-size:36px}
-.contact{font-size:14.5px}
-h2{font-size:14px}
-.note{font-size:13.5px}
-details summary{font-size:14px}
-.authors{font-size:14.5px}
-.meta{font-size:14px}
-.plinks a{font-size:13px}
-.year{font-size:15px}
-footer{font-size:13px}
-.brand,.nl{font-size:14px}
-.note-small small{font-size:13.5px}
-@media (max-width:600px){h1{font-size:30px}.nl{font-size:13.5px}}
+/* internship line */
+.seeking{margin-top:22px;padding:10px 16px;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;background:#f9f6fc;font-style:italic}
+html[data-theme=dark] .seeking{background:#2b2830}
+
+/* ============ Publications ============ */
+.note{color:var(--muted);font-size:13.5px;margin:-4px 0 12px}
+details summary{cursor:pointer;color:var(--accent);font-size:14px;margin:10px 0}
+.year{font-size:15px;margin:22px 0 10px;color:var(--ink)}
+.pubs{list-style:none;padding:0;margin:0}
+.pub{margin:0 0 18px}
+.ptitle{color:var(--ink);font-weight:600;display:block;line-height:1.35}
+.authors{font-size:14.5px;color:#3a3a3a}
+html[data-theme=dark] .authors{color:#cfcac3}
+.me{font-weight:700;text-decoration:underline;text-decoration-color:#c8b6d6;text-underline-offset:3px}
+html[data-theme=dark] .me{text-decoration-color:#6d5a85}
+.meta{font-size:14px;color:var(--muted)}
 .venue-link{color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
 .venue-link:hover{color:var(--accent)}
+.award{color:var(--award);font-variant:small-caps;letter-spacing:.02em;font-weight:600;margin-left:6px}
+.plinks{margin-left:6px}
+.plinks a{font-size:13px}
+
+/* ============ Teaching, Misc, footer, blog list ============ */
+.plain{padding-left:20px}
+.plain li{margin:4px 0}
+.date{color:var(--muted);font-variant-numeric:tabular-nums;font-size:14.5px;padding-top:2px}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);color:var(--muted);font-size:13px}
+
+/* ============ Phones ============ */
+@media (max-width:600px){
+  .page{padding:28px 20px 36px}
+  h1{font-size:30px}
+  .topbar-in{flex-direction:column;align-items:flex-start;gap:4px;padding:10px 20px}
+  .nl{gap:16px;font-size:13.5px;overflow-x:auto;max-width:100%;white-space:nowrap;scrollbar-width:none}
+  .nl::-webkit-scrollbar{display:none}
+}
